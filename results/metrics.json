@@ -1,0 +1,46 @@
+{
+  "scope": "Held-out 2D synthetic images, NOT real-world validation",
+  "accuracy": 0.967741935483871,
+  "samples": 124,
+  "class_report": {
+    "acceptable": {
+      "precision": 1.0,
+      "recall": 0.9354838709677419,
+      "f1-score": 0.9666666666666667,
+      "support": 62.0
+    },
+    "defective": {
+      "precision": 0.9393939393939394,
+      "recall": 1.0,
+      "f1-score": 0.96875,
+      "support": 62.0
+    },
+    "accuracy": 0.967741935483871,
+    "macro avg": {
+      "precision": 0.9696969696969697,
+      "recall": 0.967741935483871,
+      "f1-score": 0.9677083333333334,
+      "support": 124.0
+    },
+    "weighted avg": {
+      "precision": 0.9696969696969697,
+      "recall": 0.967741935483871,
+      "f1-score": 0.9677083333333334,
+      "support": 124.0
+    }
+  },
+  "confusion_matrix_labels": [
+    "acceptable",
+    "defective"
+  ],
+  "confusion_matrix": [
+    [
+      58,
+      4
+    ],
+    [
+      0,
+      62
+    ]
+  ]
+}

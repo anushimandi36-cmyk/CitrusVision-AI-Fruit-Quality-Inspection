@@ -1,0 +1,34 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# VS Code local settings
+.vscode/
+
+# Generated datasets
+data/train/
+data/test/
+blender_data/
+blender_data_v2/
+blender_data_v3/
+blender_data_v4/
+
+# Generated model files
+*.joblib
+
+# Temporary files
+*.tmp
+*.log
+
+# Blender backup files
+*.blend1
+*.blend2
+
+# Operating system files
+.DS_Store
+Thumbs.db
